@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Next.js build output
+.next
+
+# Environment variables
+.env.local
+.env
+
+# Local file storage
+uploads
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+* Deployment
+.DEPLOYMENT.md
